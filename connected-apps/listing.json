@@ -93,8 +93,12 @@
       "send_location",
       "send_contact",
       "send_poll",
-      "forward_messages"
+      "forward_messages",
+      "reply_message",
+      "send_reaction",
+      "edit_message",
+      "delete_message"
     ],
-    "enabled": "all 16 tools"
+    "enabled": "all 22 tools"
   }
 }

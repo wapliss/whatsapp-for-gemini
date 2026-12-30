@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "wapliss-whatsapp",
   "displayName": "Wapliss WhatsApp",
-  "description": "Use your own WhatsApp from Gemini: read chats and groups, see your latest messages, and send texts, files, locations and polls with your confirmation.",
-  "version": "1.0.1",
+  "description": "Use your own WhatsApp from Gemini: read chats and groups, see your latest messages, and send, reply, react, edit or delete with your confirmation.",
+  "version": "1.1.0",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Show me my latest WhatsApp messages",
@@ -14,7 +14,7 @@
     "name": "netdigitaltech",
     "url": "https://wapliss.com/"
   },
-  "homepage": "https://wapliss.com/integrations#gemini",
+  "homepage": "https://wapliss.com/gemini",
   "repository": "https://github.com/wapliss/whatsapp-for-gemini",
   "license": "MIT",
   "keywords": [
