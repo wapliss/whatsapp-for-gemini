@@ -48,13 +48,13 @@ everything.
 
 ## 6. Sync tools
 
-**Sync tools** must list 16 tools with no "Must fix" items. The snapshot is
+**Sync tools** must list 22 tools with no "Must fix" items. The snapshot is
 frozen for this version: any change needs a new version and endpoint.
 
 ## 7. Availability and tool settings
 
 Countries, languages (en, es), product **Gemini app**. Require user
-confirmation for the 9 send tools (`listing.json` > `tool_settings`). No
+confirmation for the 13 tools that send, edit, delete or react (`listing.json` > `tool_settings`). No
 context signals.
 
 ## 8. Testers
